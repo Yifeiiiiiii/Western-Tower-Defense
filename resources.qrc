@@ -1,0 +1,13 @@
+<RCC>
+    <qresource prefix="/resources">
+        <file>professor.png</file>
+        <file>professor1.png</file>
+        <file>professor2.png</file>
+        <file>student.png</file>
+        <file>ta.png</file>
+        <file>ta1.png</file>
+        <file>whitegoose.png</file>
+        <file>greygoose.png</file>
+        <file>canadagoose.png</file>
+    </qresource>
+</RCC>

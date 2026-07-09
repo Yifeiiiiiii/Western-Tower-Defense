@@ -1,0 +1,21 @@
+<RCC>
+    <qresource prefix="/mainMenu">
+        <file>titleCard.png</file>
+    </qresource>
+    <qresource prefix="/instructions">
+        <file>instructionsTitle.png</file>
+    </qresource>
+    <qresource prefix="/enemySprites">
+        <file>professor.png</file>
+        <file>professor1.png</file>
+        <file>professor2.png</file>
+        <file>student.png</file>
+        <file>ta.png</file>
+        <file>ta1.png</file>
+    </qresource>
+    <qresource prefix="/towerSprites">
+        <file>canadagoose.png</file>
+        <file>greygoose.png</file>
+        <file>whitegoose.png</file>
+    </qresource>
+</RCC>
